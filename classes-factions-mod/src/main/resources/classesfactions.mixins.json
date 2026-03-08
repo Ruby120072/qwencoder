@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "com.classesfactions.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"PlayerDamageMixin",
+		"PlayerWaterMixin"
+	],
+	"client": [
+		"client.HudRenderMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

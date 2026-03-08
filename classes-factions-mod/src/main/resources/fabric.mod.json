@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "classesfactions",
+	"version": "${version}",
+	"name": "Classes and Factions",
+	"description": "Adds a class/faction system with unique passive and active abilities. Choose between Human, Zombie, or Enderman.",
+	"authors": [
+		"Developer"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/classesfactions/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.classesfactions.ClassesFactionsMod"
+		],
+		"client": [
+			"com.classesfactions.client.ClassesFactionsClient"
+		]
+	},
+	"mixins": [
+		"classesfactions.mixins.json"
+	],
+	"accessWidener": "classesfactions.accesswidener",
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
